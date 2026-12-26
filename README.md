@@ -30,4 +30,4 @@ Run `npm run build` to create `dist/`. Deploy that static output to a static hos
 
 ## Verification
 
-Run `npm test` for API validation, creation, and admin authorization checks. Run `npm run build` to check the production frontend bundle.
+Run `npm test` for API validation, creation, and admin authorization checks. Run `npm run test:live` with `MONGODB_URI` and `ADMIN_TOKEN` configured to submit a clearly labeled temporary inquiry, verify it appears in the admin API, and remove it. Run `npm run build` to check the production frontend bundle.
